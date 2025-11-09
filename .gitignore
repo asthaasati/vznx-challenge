@@ -1,0 +1,34 @@
+
+/node_modules
+/.pnp
+.pnp.js
+
+# Build output
+/dist
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite build cache
+.vite/
+.output/
+
+# Local environment variables
+.env.local
+.env.*.local
+
+# IDE config
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Test reports
+/coverage
